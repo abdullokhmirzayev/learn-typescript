@@ -507,3 +507,42 @@
 
 // ############# #25. Implements #############
 
+// 1. yechim
+// interface IUser {
+// 	logger(): void
+// }
+
+// class User implements IUser {
+// 	logger(): void {
+// 		console.log('User logger')
+// 	}
+// }
+
+// 2. yechim
+// interface Drivable {
+// 	startEngine(): void
+// 	drive(speed: number): void
+// 	model: string
+// }
+
+// interface Flyable {
+// 	fly(speed: number): void
+// }
+
+// class Car implements Drivable, Flyable {
+// 	model: string
+// 	startEngine(): void {
+// 		console.log('Engine started.')
+// 	}
+
+// 	drive(speed: number): void {
+// 		console.log(`${this.model}: driving at ${speed} km/hr`)
+// 	}
+// 	fly(speed: number): void {
+// 		console.log(`${this.model}: flying at ${speed} km/hr`)
+// 	}
+// }
+
+// const toyota = new Car()
+// toyota.startEngine()
+// toyota.drive(100)
